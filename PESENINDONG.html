@@ -1,0 +1,127 @@
+<!-- PESENINDONG - HTML Template
+     Cara deploy ke GitHub Pages:
+     1) Buat repo baru di GitHub bernama: <username>.github.io (contoh: agungwicaksono.github.io)
+     2) Upload file ini sebagai index.html ke root repo.
+     3) Di Settings -> Pages, pilih branch main dan folder / (root), lalu Save.
+     4) Tunggu beberapa menit, situs akan hidup di https://<username>.github.io
+-->
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>PESENINDONG - Antar Jemput Makanan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --accent:#00c46b; --accent-dark:#00a85b; --bg:#0f1724; --card:#0b1120;
+  }
+  *{box-sizing:border-box}
+  body{font-family:'Poppins',system-ui,Segoe UI,Roboto,Arial;color:#e6f7ef;margin:0;background: radial-gradient(1200px 600px at 10% 20%, rgba(0,196,107,0.12), transparent), radial-gradient(900px 400px at 90% 80%, rgba(0,164,91,0.08), transparent), linear-gradient(180deg,#071021 0%, #0f1724 60%);min-height:100vh}
+  header{padding:28px 20px;display:flex;align-items:center;gap:18px;max-width:1100px;margin:24px auto}
+  .logo{display:flex;flex-direction:column}
+  .brand{font-weight:800;letter-spacing:2px;font-size:28px;color:var(--accent)}
+  .tag{font-size:12px;color:#9fdcc5;margin-top:4px}
+  nav{margin-left:auto;display:flex;gap:12px}
+  nav a{color:#cbeee0;text-decoration:none;padding:8px 12px;border-radius:10px;font-weight:600}
+  nav a.cta{background:var(--accent);color:#012018}
+  .container{max-width:1100px;margin:20px auto;padding:20px}
+
+  .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center}
+  .hero-card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:34px;border-radius:18px;box-shadow:0 8px 30px rgba(2,6,23,0.6);backdrop-filter: blur(6px)}
+  .hero h1{margin:0;font-size:40px;color:white}
+  .hero p{color:#cfeee0;margin-top:12px;font-size:16px}
+  .features{display:flex;gap:12px;margin-top:18px}
+  .chip{background:rgba(255,255,255,0.02);padding:10px 12px;border-radius:12px;font-weight:600}
+
+  /* order panel */
+  .order-panel{background:linear-gradient(180deg,#06131b 0%, #081725 100%);padding:18px;border-radius:14px}
+  .order-panel h3{margin:0 0 12px 0;color:var(--accent)}
+  .order-panel label{display:block;font-size:13px;color:#bfead4;margin-top:8px}
+  .order-panel input,.order-panel textarea{width:100%;padding:10px;margin-top:6px;border-radius:10px;border:1px solid rgba(255,255,255,0.06);background:transparent;color:#eafff5}
+  .btn-wa{display:inline-block;padding:12px 16px;border-radius:12px;font-weight:800;text-decoration:none;margin-top:12px;background:linear-gradient(90deg,var(--accent),var(--accent-dark));color:#02140f}
+
+  /* services grid */
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}
+  .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:18px;border-radius:12px}
+  .card h4{margin:0;color:var(--accent)}
+  .footer{max-width:1100px;margin:32px auto;padding:18px;border-radius:12px;text-align:center;color:#bfead4}
+
+  @media(max-width:900px){
+    .hero{grid-template-columns:1fr}
+    .grid{grid-template-columns:1fr 1fr}
+    nav{display:none}
+  }
+  @media(max-width:520px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <div class="brand">PESENINDONG</div>
+    <div class="tag">Antar Jemput Makanan — Cepat, Aman, Hemat</div>
+  </div>
+  <nav>
+    <a href="#layanan">Layanan</a>
+    <a href="#harga">Harga</a>
+    <a href="#order" class="cta">Pesan Sekarang</a>
+  </nav>
+</header>
+
+<main class="container">
+  <section class="hero">
+    <div class="hero-card">
+      <h1>Mau makanan datang cepat? Tenang — PESENINDONG siap bantu.</h1>
+      <p>Kami siap antar atau belikan makanan dari restoran atau warung terdekat. Driver ramah, packing rapi, sampai tepat waktu.</p>
+      <div class="features">
+        <div class="chip">Antar Instan</div>
+        <div class="chip">Harga Transparan</div>
+        <div class="chip">Pembayaran Cash/Transfer</div>
+      </div>
+
+      <div style="margin-top:18px">
+        <a class="btn-wa" href="https://wa.me/6285850817330?text=hallo%20pesenindong">Order via WhatsApp</a>
+      </div>
+    </div>
+
+    <aside class="order-panel">
+      <h3>Form Cepat</h3>
+      <label>Nama</label>
+      <input placeholder="Nama lengkap" />
+      <label>Alamat</label>
+      <input placeholder="Alamat, kecamatan, kota" />
+      <label>Detail Pesanan</label>
+      <textarea rows="3" placeholder="Contoh: 2 Nasi Goreng + Es Teh"></textarea>
+      <label>Nomor WA</label>
+      <input value="0858-5081-7330" />
+      <a class="btn-wa" href="https://wa.me/6285850817330?text=hallo%20pesenindong">Kirim & Chat di WA</a>
+    </aside>
+  </section>
+
+  <section id="layanan" style="margin-top:18px">
+    <div class="grid">
+      <div class="card"><h4>Antar Beli</h4><p>Driver belikan menu pilihanmu dan antar langsung.</p></div>
+      <div class="card"><h4>Titip Beli</h4><p>Butuh beli barang kecil? titip aja ke driver kami.</p></div>
+      <div class="card"><h4>Antar Cepat</h4><p>Layanan prioritas untuk pengantaran cepat.</p></div>
+    </div>
+  </section>
+
+  <section id="harga" style="margin-top:18px">
+    <div class="card" style="padding:18px">
+      <h4>Estimasi Harga</h4>
+      <p>Dalam kota: <strong>Rp 5.000 - Rp 15.000</strong> — tergantung jarak.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  PESENINDONG • Hubungi: 0858-5081-7330 (Agung Wicaksono) • © 2025
+</footer>
+
+</body>
+</html>
